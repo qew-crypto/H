@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+browser_data/
+screenshots/
+.venv/
+venv/
